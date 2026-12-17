@@ -49,4 +49,4 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 <img width="1061" height="738" alt="Screenshot 2026-11-29 115810" src="https://github.com/user-attachments/assets/240e646b-0a7f-442c-9448-206a52f9822a" />
 
 ## RESULT:
-Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
+Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done.
